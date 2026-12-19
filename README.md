@@ -124,7 +124,7 @@ Computer Science & Engineering (**AI & ML**) student at **Galgotias College of E
 </p>
 
 <p align="center">
-  <sub><strong>Live Deployments:</strong> &nbsp;<a href="https://prepintel-black.vercel.app">PrepIntel (Vercel + Azure + Neon)</a> &nbsp;·&nbsp; <a href="https://fittrack-ai-frontend.vercel.app">FitTrack AI (Vercel)</a></sub>
+  <sub><strong>Live Deployments:</strong> &nbsp;<a href="https://prepintel-black.vercel.app">PrepIntel (Vercel + Azure + Neon)</a> &nbsp;·&nbsp; <a href="https://fittrack-ai-frontend.vercel.app">FitTrack AI (Vercel)</a> &nbsp;·&nbsp; <a href="https://1himanshu1804442.github.io/pomodoro-puzzle-studio/">Pomodoro Puzzle Studio (GitHub Pages)</a></sub>
 </p>
 
 ---
@@ -137,7 +137,7 @@ Computer Science & Engineering (**AI & ML**) student at **Galgotias College of E
 | **[Antigravity Video Studio](https://github.com/1himanshu1804442/antigravity-video-studio)** | Local, zero-cost AI video editing, blocky 3D animations, and 9:16 Reels generation studio. | `JavaScript` `Three.js` `HyperFrames` `Whisper` |
 | **[LeetCode Solutions](https://github.com/1himanshu1804442/leetcode-solutions)** | Auto-synced Java DSA library spanning **605 solved problems** indexed by algorithmic pattern. | `Java` `DSA` `Algorithms` `LeetHub` |
 | **[De-slop LinkedIn](https://github.com/1himanshu1804442/De-slop-Linkedin)** | Manifest V3 Chrome extension rewriting corporate feed slop using on-device Gemini Nano & 2.5 Flash. | `JavaScript` `Chrome MV3` `Gemini Nano` |
-| **[Pomodoro Puzzle Studio](https://github.com/1himanshu1804442/pomodoro-puzzle-studio)** | Gamified focus timer unlocking HD photographic puzzles with 6-channel lofi audio and XP ranks. | `React 19` `Vite 8` `Vitest` |
+| **[Pomodoro Puzzle Studio](https://github.com/1himanshu1804442/pomodoro-puzzle-studio)** ([Live](https://1himanshu1804442.github.io/pomodoro-puzzle-studio/)) | Gamified focus timer unlocking HD photographic puzzles with 6-channel lofi audio and XP ranks. | `React 19` `Vite 8` `Vitest` |
 | **[Antigravity Clipboard Vision](https://github.com/1himanshu1804442/antigravity-clipboard-vision)** | Zero-click multi-screenshot visual debugging for Antigravity, Claude Code, and Codex CLI on Windows. | `PowerShell` `Windows 11` `AI Agents` |
 | **[Carouselfy](https://github.com/1himanshu1804442/carouselfy)** | Full-stack PDF carousel studio for crafting LinkedIn and Instagram slide decks quickly. | `React` `Spring Boot` `PostgreSQL` `Python` |
 | **[Shared Photo Space](https://github.com/1himanshu1804442/shared-photo-space)** | Cross-platform event photo gallery with real-time sharing via 6-digit join codes. | `TypeScript` `React Native` `Spring Boot` |
