@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-label="Live GitHub and LeetCode Engineering Telemetry">
+  <defs>
+    <clipPath id="lang-bar-clip-dark">
+      <rect x="56" y="294" width="1088" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer frame -->
+  <rect x="0.5" y="0.5" width="1199" height="369" rx="20" fill="#0B101B" stroke="#243045" stroke-width="1"/>
+
+  <!-- Left Panel: GitHub Engineering Pulse -->
+  <rect x="28" y="24" width="562" height="226" rx="14" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="48" y="54" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#38BDF8">GITHUB ENGINEERING PULSE</text>
+  <rect x="412" y="38" width="158" height="22" rx="11" fill="#08263A" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="427" cy="49" r="3" fill="#38BDF8"/>
+  <text x="438" y="53" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#38BDF8">1himanshu1804442</text>
+
+  <text x="48" y="102" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#F1F5F9">1,258</text>
+  <text x="178" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">contributions in the last 12 months</text>
+  <text x="178" y="112" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">10 PRs  ·  135 active days</text>
+
+  <rect x="48" y="128" width="255" height="48" rx="10" fill="#0B101B" stroke="#1E293B" stroke-width="1"/><text x="62" y="146" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#64748B">COMMITS</text><text x="62" y="166" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">1,213</text><text x="289" y="164" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">last 365 days</text><rect x="315" y="128" width="255" height="48" rx="10" fill="#0B101B" stroke="#1E293B" stroke-width="1"/><text x="329" y="146" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#64748B">PUBLIC REPOS</text><text x="329" y="166" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">29</text><text x="556" y="164" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">original repos</text><rect x="48" y="184" width="255" height="48" rx="10" fill="#0B101B" stroke="#1E293B" stroke-width="1"/><text x="62" y="202" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#64748B">LONGEST STREAK</text><text x="62" y="222" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">56d</text><text x="289" y="220" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">Jun 15 – Aug 9</text><rect x="315" y="184" width="255" height="48" rx="10" fill="#0B101B" stroke="#1E293B" stroke-width="1"/><text x="329" y="202" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#64748B">PEAK DAY</text><text x="329" y="222" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">49</text><text x="556" y="220" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">contribs · Jun 28</text>
+
+  <!-- Right Panel: LeetCode Arena -->
+  <rect x="610" y="24" width="562" height="226" rx="14" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="630" y="54" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FBBF24">LEETCODE ARENA</text>
+  <rect x="1037" y="38" width="115" height="22" rx="11" fill="#2B1F09" stroke="#FBBF24" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="1094.5" y="53" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FBBF24">365 DAYS BADGE</text>
+
+  <!-- Segmented Donut Ring -->
+  <circle cx="708" cy="140" r="52" fill="none" stroke="#1E293B" stroke-width="12"/>
+  <circle cx="708" cy="140" r="52" fill="none" stroke="#34D399" stroke-width="12" stroke-linecap="round" stroke-dasharray="87.85 326.73" stroke-dashoffset="-0.00" transform="rotate(-90 708 140)"/>
+    <circle cx="708" cy="140" r="52" fill="none" stroke="#FBBF24" stroke-width="12" stroke-linecap="round" stroke-dasharray="180.73 326.73" stroke-dashoffset="-92.35" transform="rotate(-90 708 140)"/>
+    <circle cx="708" cy="140" r="52" fill="none" stroke="#FB7185" stroke-width="12" stroke-linecap="round" stroke-dasharray="44.64 326.73" stroke-dashoffset="-277.58" transform="rotate(-90 708 140)"/>
+  <text x="708" y="140" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" fill="#F1F5F9">605</text>
+  <text x="708" y="159" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1" fill="#64748B">SOLVED</text>
+
+  <!-- Difficulty progress bars -->
+  <circle cx="804" cy="104" r="4" fill="#34D399"/><text x="816" y="108" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">Easy</text><rect x="878" y="100" width="140" height="7" rx="3.5" fill="#1E293B"/><rect x="878" y="100" width="40" height="7" rx="3.5" fill="#34D399"/><text x="1032" y="108" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F1F5F9">171</text><circle cx="804" cy="132" r="4" fill="#FBBF24"/><text x="816" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">Medium</text><rect x="878" y="128" width="140" height="7" rx="3.5" fill="#1E293B"/><rect x="878" y="128" width="79" height="7" rx="3.5" fill="#FBBF24"/><text x="1032" y="136" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F1F5F9">343</text><circle cx="804" cy="160" r="4" fill="#FB7185"/><text x="816" y="164" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">Hard</text><rect x="878" y="156" width="140" height="7" rx="3.5" fill="#1E293B"/><rect x="878" y="156" width="21" height="7" rx="3.5" fill="#FB7185"/><text x="1032" y="164" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F1F5F9">91</text>
+
+  <!-- Contest summary strip inside LeetCode panel -->
+  <rect x="794" y="186" width="358" height="44" rx="10" fill="#0B101B" stroke="#1E293B" stroke-width="1"/>
+  <text x="812" y="203" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#64748B">PEAK RATING</text>
+  <text x="812" y="221" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#FBBF24">1,921</text>
+
+  <line x1="922" y1="196" x2="922" y2="220" stroke="#1E293B" stroke-width="1"/>
+  <text x="938" y="203" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#64748B">CONTESTS</text>
+  <text x="938" y="221" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F1F5F9">37</text>
+
+  <line x1="1028" y1="196" x2="1028" y2="220" stroke="#1E293B" stroke-width="1"/>
+  <text x="1044" y="203" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#64748B">CURRENT</text>
+  <text x="1044" y="221" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#34D399">Top 8.81%</text>
+
+  <text x="708" y="220" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">Best #625</text>
+
+  <!-- Bottom Full-Width Language DNA Bar -->
+  <rect x="28" y="266" width="1144" height="80" rx="14" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="285" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#64748B">LANGUAGE DNA  ·  ORIGINAL PUBLIC REPOSITORIES</text>
+  <text x="1144" y="285" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">5.4 MB analyzed  ·  auto-synced</text>
+  <g clip-path="url(#lang-bar-clip-dark)">
+    <rect x="56.0" y="294" width="416.5" height="12" fill="#EAB308"/><rect x="472.5" y="294" width="325.0" height="12" fill="#F97316"/><rect x="797.5" y="294" width="142.2" height="12" fill="#EF4444"/><rect x="939.7" y="294" width="132.0" height="12" fill="#3B82F6"/><rect x="1071.8" y="294" width="54.2" height="12" fill="#0284C7"/><rect x="1125.9" y="294" width="18.1" height="12" fill="#8B5CF6"/>
+  </g>
+  <circle cx="60" cy="328" r="4.5" fill="#EAB308"/><text x="71" y="332" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">JavaScript  36.9%</text><circle cx="222" cy="328" r="4.5" fill="#F97316"/><text x="233" y="332" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">Java  28.8%</text><circle cx="342" cy="328" r="4.5" fill="#EF4444"/><text x="353" y="332" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">HTML  12.6%</text><circle cx="462" cy="328" r="4.5" fill="#3B82F6"/><text x="473" y="332" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">Python  11.7%</text><circle cx="596" cy="328" r="4.5" fill="#0284C7"/><text x="607" y="332" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">TypeScript  4.8%</text><circle cx="751" cy="328" r="4.5" fill="#8B5CF6"/><text x="762" y="332" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">CSS  1.6%</text>
+</svg>
