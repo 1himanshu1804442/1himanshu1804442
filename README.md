@@ -1,5 +1,14 @@
 <div align="center">
 
+<!-- Animated Typing Header -->
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Himanshu+Yadav;Full-Stack+Systems+Engineer;AI+%26+ML+Researcher;LeetCode+605%2B+Solved+%7C+Peak+1921;Passionate+Problem+Solver" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0284C7&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Himanshu+Yadav;Full-Stack+Systems+Engineer;AI+%26+ML+Researcher;LeetCode+605%2B+Solved+%7C+Peak+1921;Passionate+Problem+Solver" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Himanshu+Yadav;Full-Stack+Systems+Engineer;AI+%26+ML+Researcher;LeetCode+605%2B+Solved+%7C+Peak+1921;Passionate+Problem+Solver" alt="Typing SVG" />
+  </picture>
+</h1>
+
 <a href="https://github.com/1himanshu1804442">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
