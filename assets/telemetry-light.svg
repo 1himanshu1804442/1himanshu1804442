@@ -49,7 +49,7 @@
 
   <line x1="1028" y1="196" x2="1028" y2="220" stroke="#E2E8F0" stroke-width="1"/>
   <text x="1044" y="203" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#64748B">CURRENT</text>
-  <text x="1044" y="221" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#059669">Top 8.81%</text>
+  <text x="1044" y="221" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#059669">Top 8.83%</text>
 
   <text x="708" y="220" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">Best #625</text>
 
