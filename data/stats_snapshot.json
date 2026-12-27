@@ -45,11 +45,10 @@
       "longest_streak": 56,
       "peak_count": 49,
       "peak_date": "2026-06-28",
-      "total_days": 371
+      "total_days": 365
     },
     "total_contributions": 1296,
     "weekly_totals": [
-      0,
       0,
       0,
       0,
@@ -101,41 +100,10 @@
       4,
       12,
       6,
-      32
+      32,
+      0
     ],
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "contributionCount": 0,
-            "date": "2025-12-21"
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-22"
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-23"
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-24"
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-25"
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-26"
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-27"
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -1797,6 +1765,14 @@
           {
             "contributionCount": 0,
             "date": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "contributionCount": 0,
+            "date": "2026-12-27"
           }
         ]
       }
